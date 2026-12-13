@@ -1,20 +1,20 @@
 extends Node2D
 
 @onready var body = $"../AnimatedSprite2D"
-@onready var character_body_2d: CharacterBody2D = $".."
+@onready var gun: AnimatedSprite2D = $Gun
+
 
 func _process(_delta):
 	var mouse = get_global_mouse_position()
 	var aim = mouse - global_position
 	rotation = aim.angle()
-	var rotation2 = rotation
 
 
 	var facing_left = aim.x < 0
+	
 	if rotation < -1.6 || rotation > -1.5 :
 		if rotation < 1.5 || rotation > 1.6 :
-			if rotation != rotation2:
-				body.flip_h = facing_left
+			body.flip_h = facing_left
 				
 	
 			if facing_left:
@@ -23,3 +23,9 @@ func _process(_delta):
 			else:
 				position.x = 2
 				scale.y = 1
+				
+	if Input.is_action_just_pressed("weapon"):
+		gun.play("Fire")
+		
+	if Input.is_action_just_pressed("reload"):
+		gun.play("Reload")
