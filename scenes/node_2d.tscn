@@ -5,11 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://b5ysgablcnumd" path="res://assets/images/helath_bar_but_berr.webp" id="3_04qyp"]
 [ext_resource type="Texture2D" uid="uid://cir67mbatyx2h" path="res://assets/images/6bullets.webp" id="4_04qyp"]
 [ext_resource type="AudioStream" uid="uid://cxnclaqwm0ihm" path="res://assets/music/BeepBox-Song lvl 1.mp3" id="4_4vge2"]
-<<<<<<< Updated upstream
 [ext_resource type="Script" uid="uid://bo7vd0kjiq8g" path="res://scenes/canvas_layer.gd" id="4_j7wrs"]
-=======
 [ext_resource type="Texture2D" path="res://assets/images/background_lvl_1.webp" id="6_j7wrs"]
->>>>>>> Stashed changes
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0

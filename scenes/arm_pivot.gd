@@ -42,7 +42,7 @@ func _process(_delta):
 
 			var b = sceneBullet.instantiate()
 			b.direction = rotation
-			b.position = position +Vector2(22,-15.3)
+			b.position = position + Vector2(20,-7).rotated(rotation)
 			add_sibling(b)
 			print(b)
 
