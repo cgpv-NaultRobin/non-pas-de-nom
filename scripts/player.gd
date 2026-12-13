@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
-
+@export var vie = 3
+@export var dommage = 1
 const SPEED = 130
 const JUMP_VELOCITY = -300.0
 
@@ -40,3 +41,14 @@ func _physics_process(delta: float) -> void:
 		animated_sprite_2d.play("Jump")
 	
 	move_and_slide()
+func takeDammage(degat)-> void:
+	vie -= degat
+	if vie <= 0:
+		get_tree().reload_current_scene()
+
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	print('b')
+	if body.is_in_group("enemy"):
+		takeDammage(body.contact())
+		print('a') # Replace with function body.
