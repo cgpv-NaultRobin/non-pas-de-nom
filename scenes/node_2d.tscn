@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://scenes/player.tscn" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://d22rlcljqqota" path="res://scenes/enemy.tscn" id="2_4dvvg"]
 [ext_resource type="Texture2D" uid="uid://b1yaw52fdp72s" path="res://assets/images/empty_barrel.webp" id="2_rnjyy"]
+[ext_resource type="AudioStream" uid="uid://cxnclaqwm0ihm" path="res://assets/music/BeepBox-Song lvl 1.mp3" id="4_4vge2"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0
@@ -42,3 +43,7 @@ shape = SubResource("WorldBoundaryShape2D_0e48y")
 position = Vector2(2, 25)
 collision_layer = 4
 collision_mask = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1471998977]
+stream = ExtResource("4_4vge2")
+autoplay = true

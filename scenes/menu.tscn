@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ddig5g21g1net" path="res://scenes/menu.gd" id="1_yqeox"]
 [ext_resource type="Texture2D" uid="uid://dglh6hofcsxdh" path="res://assets/images/menu_background.webp" id="2_vjb58"]
+[ext_resource type="AudioStream" uid="uid://b5n454m04an1p" path="res://assets/music/BeepBox-Song menu.mp3" id="3_con2f"]
 
 [node name="Menu" type="Control" unique_id=1976948335]
 layout_mode = 3
@@ -45,6 +46,10 @@ text = "Quit
 
 
 "
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1348314578]
+stream = ExtResource("3_con2f")
+autoplay = true
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Quit" to="." method="_on_quit_pressed"]
