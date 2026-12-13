@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cyyfmy8m4h7t3"]
+
+[ext_resource type="Script" uid="uid://cs67hfv7vx3dt" path="res://fishing/feesh_minigame.gd" id="1_fasnb"]
+
+[node name="FeeshMinigame" type="Control" unique_id=1249656363]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fasnb")
+
+[node name="Bar" type="ColorRect" parent="." unique_id=293770294]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 300.0
+offset_right = 776.0
+offset_bottom = 340.0
+color = Color(0.11764706, 0.16470589, 0.21960784, 1)
+
+[node name="Zone" type="ColorRect" parent="Bar" unique_id=135655823]
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 40.0
+color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+
+[node name="Marker" type="ColorRect" parent="Bar" unique_id=1450257764]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 40.0
+
+[node name="ResultLabel" type="Label" parent="." unique_id=338217937]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
