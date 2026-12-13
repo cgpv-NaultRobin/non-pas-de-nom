@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ca8suv6gib7m0"]
 
-[ext_resource type="Texture2D" uid="uid://sndmpfcxn6m3" path="res://icon.svg" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://dgun1tjpkf4n0" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://b5ysgablcnumd" path="res://helath_bar_but_berr.webp" id="2_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
 size = Vector2(28, 32)
@@ -16,5 +16,6 @@ scale = Vector2(1.329223, 1.1563504)
 shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1790245799]
-scale = Vector2(0.2560778, 0.246322)
-texture = ExtResource("1_4flbx")
+position = Vector2(-0.5000011, -1)
+scale = Vector2(0.96875006, 1.0624999)
+texture = ExtResource("2_onrkg")
