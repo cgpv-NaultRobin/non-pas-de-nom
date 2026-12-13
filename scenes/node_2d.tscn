@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://by7ynxlxpninx"]
 
-[ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://player.tscn" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://scenes/player.tscn" id="1_wtcfe"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0
