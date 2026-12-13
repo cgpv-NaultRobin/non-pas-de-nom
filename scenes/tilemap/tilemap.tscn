@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cqece2l7f6tlf"]
 
-[ext_resource type="Texture2D" uid="uid://djt56frfpn0mc" path="res://tilemap/tilemapplaceholder.png" id="1_epdic"]
+[ext_resource type="Texture2D" uid="uid://djt56frfpn0mc" path="res://scenes/tilemap/tilemapplaceholder.png" id="1_epdic"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nsmjb"]
 texture = ExtResource("1_epdic")

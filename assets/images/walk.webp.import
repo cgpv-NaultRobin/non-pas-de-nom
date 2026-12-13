@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djt56frfpn0mc"
-path="res://.godot/imported/tilemapplaceholder.png-f737b300cd96046ec6f378fae6ad5ab8.ctex"
+uid="uid://bupp0l2kret0w"
+path="res://.godot/imported/walk.webp-e4d4c8d684191ed9e76e4f4168dd8bce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://tilemap/tilemapplaceholder.png"
-dest_files=["res://.godot/imported/tilemapplaceholder.png-f737b300cd96046ec6f378fae6ad5ab8.ctex"]
+source_file="res://assets/images/walk.webp"
+dest_files=["res://.godot/imported/walk.webp-e4d4c8d684191ed9e76e4f4168dd8bce.ctex"]
 
 [params]
 
