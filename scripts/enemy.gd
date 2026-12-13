@@ -23,7 +23,7 @@ func _physics_process(delta: float) -> void:
 		var distance_x := player.global_position.x - global_position.x
 		
 		if absf(distance_x) <= HIT_DISTANCE:
-			print("Colliding with player!")
+			#print("Colliding with player!")
 			contact()
 		if !collision:
 			if absf(distance_x) <= CHASE_RANGE:
@@ -39,7 +39,9 @@ func _physics_process(delta: float) -> void:
 	
 	velocity.x += direction * SPEED
 	velocity.x /= 1.1
+	animated_sprite_2d.speed_scale = velocity.x / 100 * direction
 	move_and_slide()
+	
 	
 func contact()-> void:
 		collision = true

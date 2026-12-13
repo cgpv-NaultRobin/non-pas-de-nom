@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://scenes/player.tscn" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://d22rlcljqqota" path="res://scenes/enemy.tscn" id="2_4dvvg"]
+[ext_resource type="Texture2D" uid="uid://b1yaw52fdp72s" path="res://assets/images/empty_barrel.webp" id="2_rnjyy"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0
@@ -17,6 +18,16 @@ collision_layer = 2
 position = Vector2(0, -5)
 zoom = Vector2(4, 4)
 position_smoothing_enabled = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player/Camera2D" unique_id=1418099587]
+
+[node name="TextureRect" type="TextureRect" parent="Player/Camera2D/CanvasLayer" unique_id=869386794]
+offset_right = 170.0
+offset_bottom = 166.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_rnjyy")
+expand_mode = 1
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1832185905]
 position = Vector2(3, 25)

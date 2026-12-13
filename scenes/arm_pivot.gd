@@ -2,7 +2,7 @@ extends Node2D
 
 @onready var body = $"../AnimatedSprite2D"
 @onready var gun: AnimatedSprite2D = $Gun
-
+var bullet = 6
 
 func _process(_delta):
 	var mouse = get_global_mouse_position()
@@ -25,7 +25,13 @@ func _process(_delta):
 				scale.y = 1
 				
 	if Input.is_action_just_pressed("weapon"):
-		gun.play("Fire")
+		if bullet > 0:
+			gun.play("Fire")
+			bullet -= 1
+		else:
+			gun.play("Reload")
+			bullet = 6
 		
 	if Input.is_action_just_pressed("reload"):
 		gun.play("Reload")
+		bullet = 6
