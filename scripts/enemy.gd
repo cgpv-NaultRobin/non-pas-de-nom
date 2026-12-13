@@ -1,6 +1,6 @@
 extends CharacterBody2D
-@export var vie = 1
-@export var dommage = 1
+@export var vie = 6
+@export var dommage = 2
 const HIT_DISTANCE := 5.0 
 const SPEED = 20.0
 @onready var player: Node2D = get_tree().get_first_node_in_group("player")
@@ -46,3 +46,7 @@ func _physics_process(delta: float) -> void:
 	
 func contact()-> float:
 		return dommage
+func Ouch(degat)-> void:
+	vie -= degat
+	if(vie <= 0):
+		self.queue_free()
