@@ -74,7 +74,7 @@ animations = [{
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7xaro"]
 
-[node name="enemy" type="CharacterBody2D" unique_id=1493021295]
+[node name="enemy" type="CharacterBody2D" unique_id=1493021295 groups=["enemy"]]
 collision_layer = 2
 collision_mask = 3
 script = ExtResource("1_md0e3")

@@ -1,5 +1,6 @@
 extends CharacterBody2D
-
+@export var vie = 1
+@export var dommage = 1.0
 const HIT_DISTANCE := 5.0 
 const SPEED = 20.0
 @onready var player: Node2D = get_tree().get_first_node_in_group("player")
@@ -21,10 +22,10 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	if player and is_instance_valid(player):
 		var distance_x := player.global_position.x - global_position.x
-		
 		if absf(distance_x) <= HIT_DISTANCE:
-			print("Colliding with player!")
-			contact()
+			#print("Colliding with player!")
+			collision = true
+		
 		if !collision:
 			if absf(distance_x) <= CHASE_RANGE:
 				direction = signf(distance_x)
@@ -41,5 +42,5 @@ func _physics_process(delta: float) -> void:
 	velocity.x /= 1.1
 	move_and_slide()
 	
-func contact()-> void:
-		collision = true
+func contact()-> float:
+		return dommage
