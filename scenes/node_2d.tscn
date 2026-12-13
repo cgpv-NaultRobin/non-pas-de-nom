@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cir67mbatyx2h" path="res://assets/images/6bullets.webp" id="4_04qyp"]
 [ext_resource type="AudioStream" uid="uid://cxnclaqwm0ihm" path="res://assets/music/BeepBox-Song lvl 1.mp3" id="4_4vge2"]
 [ext_resource type="Script" uid="uid://bo7vd0kjiq8g" path="res://scenes/canvas_layer.gd" id="4_j7wrs"]
-[ext_resource type="Texture2D" path="res://assets/images/background_lvl_1.webp" id="6_j7wrs"]
+[ext_resource type="Texture2D" uid="uid://dkt6s7toh141w" path="res://assets/images/background_lvl_1.webp" id="6_j7wrs"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0
@@ -21,7 +21,6 @@ collision_layer = 2
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=235464172]
 position = Vector2(0, -5)
 zoom = Vector2(4, 4)
-position_smoothing_enabled = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1832185905]
 position = Vector2(3, 25)
@@ -90,14 +89,16 @@ texture = ExtResource("3_04qyp")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1038008396]
-z_index = -1
+[node name="TextureRect" type="TextureRect" parent="." unique_id=582858289]
+z_index = -4096
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -209.0
+offset_top = 258.0
+offset_right = 1163.0
+offset_bottom = 614.0
 grow_horizontal = 2
 grow_vertical = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
 texture = ExtResource("6_j7wrs")
 expand_mode = 1
