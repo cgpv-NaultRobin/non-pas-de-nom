@@ -11,7 +11,7 @@ distance = 74.0
 [node name="World" type="Node2D" unique_id=1906303464]
 position = Vector2(202, 65)
 
-[node name="Player" parent="." unique_id=752197626 groups=["player"] instance=ExtResource("1_wtcfe")]
+[node name="Player" parent="." unique_id=752197626 instance=ExtResource("1_wtcfe")]
 position = Vector2(53, 30)
 collision_layer = 2
 

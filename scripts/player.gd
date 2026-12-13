@@ -48,5 +48,7 @@ func takeDammage(degat)-> void:
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
+	print('b')
 	if body.is_in_group("enemy"):
-		takeDammage(body.contact()) # Replace with function body.
+		takeDammage(body.contact())
+		print('a') # Replace with function body.
