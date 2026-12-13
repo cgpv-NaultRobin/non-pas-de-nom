@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cc8lwaaqoe5gp"]
+
+[ext_resource type="Script" uid="uid://ctmig6cuqcjxp" path="res://killZone.gd" id="1_bw3er"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bw3er"]
+size = Vector2(1161, 646)
+
+[node name="Area2D" type="Area2D" unique_id=1261734780]
+collision_layer = 2
+script = ExtResource("1_bw3er")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1519615389]
+position = Vector2(578.5, 328)
+shape = SubResource("RectangleShape2D_bw3er")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

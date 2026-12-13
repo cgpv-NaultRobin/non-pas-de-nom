@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://by7ynxlxpninx"]
 
 [ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://player.tscn" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://cc8lwaaqoe5gp" path="res://Killzone.tscn" id="2_0e48y"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0e48y"]
 distance = 74.0
@@ -9,7 +10,7 @@ distance = 74.0
 position = Vector2(202, 65)
 
 [node name="CharacterBody2D" parent="." unique_id=752197626 instance=ExtResource("1_wtcfe")]
-position = Vector2(53, 30)
+position = Vector2(73, -19)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1832185905]
 
@@ -18,3 +19,6 @@ light_mask = 2
 visibility_layer = 0
 position = Vector2(-195, 579)
 shape = SubResource("WorldBoundaryShape2D_0e48y")
+
+[node name="Area2D" parent="." unique_id=1261734780 instance=ExtResource("2_0e48y")]
+position = Vector2(122, -62)

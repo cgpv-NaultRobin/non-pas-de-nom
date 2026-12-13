@@ -3,7 +3,7 @@ extends CharacterBody2D
 
 const SPEED = 130
 const JUMP_VELOCITY = -300.0
-
+@export var max_health: int = 3
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -27,3 +27,16 @@ func _physics_process(delta: float) -> void:
 	
 	
 	move_and_slide()
+	
+@onready var health: int = max_health
+
+
+func take_damage(amount: int) -> void:
+	health -= amount
+	print("Health left: ", health)
+	
+	if health <= 0:
+		die()
+
+func die() -> void:
+	get_tree().call_deferred("reload_current_scene")
