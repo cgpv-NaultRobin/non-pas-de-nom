@@ -2,9 +2,14 @@ extends CharacterBody2D
 
 @export var vie = 3
 @export var dommage = 1
+
+
 const SPEED = 130
 const JUMP_VELOCITY = -300.0
+var beerFull = preload("res://assets/images/helath_bar_but_berr.webp")
+var beerEmpty = preload("res://assets/images/helath_bar_but_berr_but_broken.webp")
 
+@onready var h_box_container: HBoxContainer = $"../CanvasLayer/vies/HBoxContainer"
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
@@ -43,12 +48,17 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 func takeDammage(degat)-> void:
 	vie -= degat
+	var hearts = h_box_container.get_children()
+	for i in range(hearts.size()):
+		if i < vie:
+			hearts[i].texture = beerFull
+		else:
+			hearts[i].texture = beerEmpty
 	if vie <= 0:
 		get_tree().reload_current_scene()
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
-	print('b')
+
 	if body.is_in_group("enemy"):
 		takeDammage(body.contact())
-		print('a') # Replace with function body.
