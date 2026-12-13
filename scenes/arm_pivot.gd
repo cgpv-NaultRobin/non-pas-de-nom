@@ -30,8 +30,11 @@ func _process(_delta):
 			bullet -= 1
 		else:
 			gun.play("Reload")
-			bullet = 6
 		
 	if Input.is_action_just_pressed("reload"):
 		gun.play("Reload")
+
+
+func _on_gun_animation_finished() -> void:
+	if gun.animation == "Reload":
 		bullet = 6
