@@ -11,6 +11,7 @@ const bullet3 = preload("res://assets/images/3bullets.webp")
 const bullet4 = preload("res://assets/images/4bullets.webp")
 const bullet5 = preload("res://assets/images/5bullets.png")
 const bullet6 = preload("res://assets/images/6bullets.webp")
+var sceneBullet = preload("res://scenes/bullet.tscn")
 
 var bullet = 6
 
@@ -38,14 +39,13 @@ func _process(_delta):
 		if bullet > 0:
 			gun.play("Fire")
 			bullet -= 1
-<<<<<<< Updated upstream
-=======
+
 			var b = sceneBullet.instantiate()
 			b.direction = rotation
 			b.position = position +Vector2(22,-15.3)
 			add_sibling(b)
 			print(b)
->>>>>>> Stashed changes
+
 		else:
 			gun.play("Reload")
 			
