@@ -2,16 +2,26 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<<< HEAD:scenes/tilemap/tilemapplaceholder.png.import
 uid="uid://djt56frfpn0mc"
 path="res://.godot/imported/tilemapplaceholder.png-f8a2b58da326020f8a771fd2ed771f78.ctex"
+========
+uid="uid://qi0iva3eu16"
+path="res://.godot/imported/TileMap.png-68711e77b2499339547e44a42b44b6aa.ctex"
+>>>>>>>> tilemap:scenes/tilemap/TileMap.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<<< HEAD:scenes/tilemap/tilemapplaceholder.png.import
 source_file="res://scenes/tilemap/tilemapplaceholder.png"
 dest_files=["res://.godot/imported/tilemapplaceholder.png-f8a2b58da326020f8a771fd2ed771f78.ctex"]
+========
+source_file="res://tilemap/TileMap.png"
+dest_files=["res://.godot/imported/TileMap.png-68711e77b2499339547e44a42b44b6aa.ctex"]
+>>>>>>>> tilemap:scenes/tilemap/TileMap.png.import
 
 [params]
 
