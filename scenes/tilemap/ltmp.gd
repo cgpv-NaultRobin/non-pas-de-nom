@@ -43,7 +43,7 @@ const RENDER_CELLS_FOR_LOGICAL := [
 
 
 func _ready() -> void:
-	self_modulate = Color(0.024, 1.0, 1.0, 0.553)
+	self_modulate = Color.TRANSPARENT
 	if render_atlas_by_mask.size() < 16:
 		push_error("render_atlas_by_mask must contain 16 entries!")
 		return
