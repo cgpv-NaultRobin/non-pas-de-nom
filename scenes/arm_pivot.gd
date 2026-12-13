@@ -38,6 +38,14 @@ func _process(_delta):
 		if bullet > 0:
 			gun.play("Fire")
 			bullet -= 1
+<<<<<<< Updated upstream
+=======
+			var b = sceneBullet.instantiate()
+			b.direction = rotation
+			b.position = position +Vector2(22,-15.3)
+			add_sibling(b)
+			print(b)
+>>>>>>> Stashed changes
 		else:
 			gun.play("Reload")
 			
