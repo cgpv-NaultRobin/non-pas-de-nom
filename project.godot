@@ -12,7 +12,6 @@ config_version=5
 
 config/name="Non_pas_tout_de_suite"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
 
 [display]
 
