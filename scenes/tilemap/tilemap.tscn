@@ -1,8 +1,11 @@
 [gd_scene format=4 uid="uid://cqece2l7f6tlf"]
 
-[ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://player.tscn" id="2_toa5u"]
+[ext_resource type="Script" uid="uid://bo7vd0kjiq8g" path="res://scenes/canvas_layer.gd" id="2_ep3jv"]
+[ext_resource type="PackedScene" uid="uid://ca8suv6gib7m0" path="res://scenes/player.tscn" id="2_toa5u"]
 [ext_resource type="Texture2D" uid="uid://qi0iva3eu16" path="res://tilemap/TileMap.png" id="2_yipvg"]
+[ext_resource type="Texture2D" uid="uid://cir67mbatyx2h" path="res://assets/images/6bullets.webp" id="3_3e13g"]
 [ext_resource type="Texture2D" uid="uid://dvte43tw3ucck" path="res://tilemap/id.png" id="3_bbdnb"]
+[ext_resource type="Texture2D" uid="uid://b5ysgablcnumd" path="res://assets/images/helath_bar_but_berr.webp" id="4_h0gdp"]
 [ext_resource type="Script" uid="uid://b5d831ctsl5wf" path="res://tilemap/ltmp.gd" id="4_odsc2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yipvg"]
@@ -48,6 +51,55 @@ sources/1 = SubResource("TileSetAtlasSource_1qwm1")
 position = Vector2(300, 0)
 
 [node name="CharacterBody2D" parent="Node2D" unique_id=752197626 instance=ExtResource("2_toa5u")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Node2D" unique_id=984526183]
+script = ExtResource("2_ep3jv")
+
+[node name="TextureRect" type="TextureRect" parent="Node2D/CanvasLayer" unique_id=436673097]
+offset_right = 170.0
+offset_bottom = 166.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_3e13g")
+expand_mode = 1
+
+[node name="vies" type="VBoxContainer" parent="Node2D/CanvasLayer" unique_id=233381250]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -274.0
+offset_bottom = 126.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Node2D/CanvasLayer/vies" unique_id=1133487191]
+layout_mode = 2
+
+[node name="Beer3" type="TextureRect" parent="Node2D/CanvasLayer/vies/HBoxContainer" unique_id=234935664]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("4_h0gdp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Beer2" type="TextureRect" parent="Node2D/CanvasLayer/vies/HBoxContainer" unique_id=1119850193]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("4_h0gdp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Beer" type="TextureRect" parent="Node2D/CanvasLayer/vies/HBoxContainer" unique_id=765211686]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 18
+size_flags_vertical = 20
+texture = ExtResource("4_h0gdp")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="dualTileMap" type="Node2D" parent="." unique_id=2125161443]
 
